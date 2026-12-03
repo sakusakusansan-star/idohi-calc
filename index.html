@@ -49,7 +49,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .howto li::before{content:counter(s);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:.8rem;margin-right:4px}
 
 /* 稼働 */
-.trip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:18px}
+.trip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:18px}
 .f{display:block;font-weight:700;font-size:.92rem;margin:0 0 4px}
 .hint{color:var(--sub);font-size:.85rem;font-weight:400}
 .title{width:100%;min-height:46px;border:1px solid var(--line);background:var(--field);border-radius:10px;padding:8px 10px;font-size:16px}
@@ -117,9 +117,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .ci{border-left:5px solid var(--line);background:var(--card);padding:8px 12px;margin:6px 0;border-radius:0 8px 8px 0;font-size:.92rem}
 .ci.err{border-color:var(--err);background:var(--errbg)}.ci.warn{border-color:var(--warn);background:var(--warnbg)}.ci.info{border-color:var(--info);background:var(--infobg)}
 .ci.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok);font-weight:700}
-.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:20px 16px;text-align:center;color:var(--sub);margin-bottom:12px}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:20px 16px;text-align:center;color:var(--sub);margin-bottom:12px}
 
-.out{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.out{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-top:22px}
 .out textarea{width:100%;min-height:220px;border:1px solid var(--line);border-radius:8px;background:var(--field);padding:10px;font-size:15px;line-height:1.55;resize:vertical}
 .status{display:block;min-height:1.5em;margin-top:6px;color:var(--ok);font-weight:700;font-size:.9rem}
 .settings{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.92rem}
@@ -137,7 +137,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .period input{width:100%;min-height:44px;padding:6px 8px;border:1px solid var(--line);background:var(--field);border-radius:8px;font-size:16px;color:var(--ink)}
 .preview{width:100%;min-height:200px;border:1px solid var(--line);border-radius:8px;background:var(--field);padding:10px;font-size:15px;line-height:1.55;resize:vertical;margin-top:4px}
 .sec{margin-top:16px}
-.list{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:8px}
 .li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;width:100%;text-align:left;cursor:pointer;min-height:56px}
 .li:last-child{border-bottom:0}
 .li.cur{background:var(--accent-soft)}
@@ -276,7 +276,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .fold{margin-top:8px}
 .fold summary{list-style:none;justify-content:space-between;gap:10px;min-height:48px;color:var(--ink)}
 .fold summary::-webkit-details-marker{display:none}
-.fold summary b{display:block;font-size:.95rem;font-weight:800}
+.fold summary b{display:block;font-size:.95rem;font-weight:700}
 .fold summary small{display:block;font-size:.8rem;color:var(--sub);font-weight:400;margin-top:1px}
 .fold summary::after{content:'';flex:none;width:9px;height:9px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:rotate(45deg);margin:0 4px 4px 0;transition:transform .15s}
 .fold[open] summary::after{transform:rotate(-135deg);margin:4px 4px 0 0}
