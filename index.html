@@ -885,7 +885,7 @@ button,input,select,textarea{font:inherit;color:inherit}
           return;
         }
         backup(false);start();})
-      .withFailureHandler(function(){$('loading').textContent='読み込めませんでした。ページを開き直してください';})
+      .withFailureHandler(function(err){var el=$('loading');el.innerHTML=GasClient.errorHtml(err&&err.message?err:{message:'電波のよいところで、もう一度お試しください。'},'読み込めませんでした','もう一度読み込む');var r=el.querySelector('[data-sg-retry]');if(r)r.onclick=function(){location.reload();};})
       .loadState();
   }
   boot();
